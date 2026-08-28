@@ -182,6 +182,7 @@ Google Dork Hacking Databases --> Check the link below 👇
 - LinkFinder: https://github.com/GerbenJavado/LinkFinder
 - TheHarvester: https://github.com/laramies/theHarvester
 - dirb: https://github.com/v0re/dirb
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 - ffuf: https://github.com/ffuf/ffuf
 - waybackurls: https://github.com/tomnomnom/waybackurls
 - Seclist: https://github.com/danielmiessler/SecLists
